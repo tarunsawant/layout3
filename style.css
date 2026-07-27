@@ -1,0 +1,753 @@
+        @import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+        * {
+            text-decoration: none;
+        }
+
+        .color {
+            color: rgba(37, 99, 235, 1);
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        .logo {
+            margin-left: -64px;
+        }
+
+        h1 {
+            font-family: "Poppins", sans-serif;
+            font-size: 32px;
+            font-weight: 600;
+            line-height: 135%;
+            letter-spacing: 0%;
+            color: rgba(3, 7, 18, 1);
+            margin-left: -232px;
+            margin-top: 48px;
+            margin-bottom: 10px;
+        }
+
+        .para {
+            font-family: "Lato", sans-serif;
+            font-size: 14PX;
+            font-weight: 400;
+            line-height: 150%;
+            color: rgba(98, 101, 109, 1);
+            margin-left: -122px;
+            margin-bottom: 32px;
+        }
+
+        span {
+            font-family: "Lato", sans-serif;
+            font-size: 14PX;
+            font-weight: 400;
+            line-height: 150%;
+            color: rgba(37, 99, 235, 1);
+            text-decoration: none;
+        }
+
+        .mail-box {
+            width: 340px;
+            border-radius: 6px;
+            height: 44px;
+            border: 1px solid rgba(228, 234, 247, 1);
+            background-color: rgba(245, 248, 255, 1);
+            display: flex;
+            align-items: center;
+        }
+
+        #email {
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 24px;
+            color: rgba(145, 151, 166, 1);
+            background-color: rgba(245, 248, 255, 1);
+            border: none;
+            outline: none;
+        }
+
+        #password {
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 24px;
+            border: none;
+            outline: none;
+            color: rgba(145, 151, 166, 1);
+            background-color: rgba(245, 248, 255, 1);
+        }
+
+        .password-box {
+            margin-top: 10px;
+            width: 340px;
+            border-radius: 6px;
+            height: 44px;
+            border: 1px solid rgba(228, 234, 247, 1);
+            background-color: rgba(245, 248, 255, 1);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+        }
+
+        .password-svg {
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        .mail-svg {
+            padding: 10px;
+        }
+
+        .checkbox {
+            display: flex;
+            align-items: center;
+        }
+
+        .f-password {
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 150%;
+            letter-spacing: 0%;
+            color: rgba(98, 101, 109, 1);
+            font-family: "Lato", sans-serif;
+            margin-left: 118px;
+        }
+
+        .r-me {
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 150%;
+            letter-spacing: 0%;
+            color: rgba(98, 101, 109, 1);
+            font-family: "Lato", sans-serif;
+
+        }
+
+        .parent-checkbox {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        button {
+            height: 48px;
+            width: 340px;
+            border-radius: 50px;
+            background: linear-gradient(83.67deg, #2194FF 10.02%, #2563EB 90.05%);
+            color: rgba(255, 255, 255, 1);
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 20px;
+            letter-spacing: 0px;
+            font-family: "Poppins", sans-serif;
+            border: none;
+        }
+
+        .line-text {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 340px;
+            user-select: none;
+        }
+
+        .line-text hr {
+            flex: 1;
+            border-top: 1px solid rgba(201, 207, 219, 1);
+        }
+
+        .line-text p {
+            color: rgba(145, 151, 166, 1);
+            font-size: 14px;
+            white-space: nowrap;
+            font-family: "Lato", sans-serif;
+        }
+
+        .gf-button {
+            display: flex;
+            gap: 10px;
+        }
+
+        .google {
+            height: 41px;
+            width: 166px;
+            border-radius: 6px;
+            border: 1px solid rgba(228, 234, 247, 1);
+            background-color: rgba(255, 255, 255, 1);
+            align-items: center;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            color: rgba(98, 101, 109, 1);
+
+        }
+
+        .google a {
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 150%;
+            color: rgba(98, 101, 109, 1);
+            font-family: "Lato", sans-serif;
+        }
+
+        .facebook {
+            height: 41px;
+            width: 166px;
+            border-radius: 6px;
+            border: 1px solid rgba(228, 234, 247, 1);
+            background-color: rgba(255, 255, 255, 1);
+            align-items: center;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            color: rgba(98, 101, 109, 1);
+        }
+
+        .facebook a {
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 150%;
+            font-family: "Lato", sans-serif;
+        }
+
+        .bt:hover {
+            background-color: white;
+            transition: all 600ms;
+            color: rgba(37, 218, 197, 1);
+            border: 2px solid rgba(37, 218, 197, 1);
+        }
+
+        .blob-btn-fill {
+            position: relative;
+            font-size: 16px;
+            font-weight: 400;
+            border: none;
+            border-radius: 100px;
+            cursor: pointer;
+            overflow: hidden;
+            z-index: 1;
+            width: 340px;
+            height: 48px;
+            color: rgba(255, 255, 255, 1);
+            margin-top: 24px;
+            transition: color 0.4s ease;
+        }
+
+        .btn-text {
+            color: white;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 20px;
+            font-family: "Poppins", sans-serif;
+        }
+
+        .blob-btn-fill .btn-text {
+            position: relative;
+            z-index: 3;
+            transition: all 0.4s ease;
+        }
+
+        .blob-btn-fill .blob-container {
+            position: absolute;
+            inset: 2px;
+            overflow: hidden;
+            border-radius: 50px;
+            display: flex;
+            z-index: 2;
+        }
+
+        .blob-btn-fill .blob {
+            flex: 1;
+            background: #fff;
+            border-radius: 50%;
+            transform: scale(0) translateY(100%);
+            transition: transform 0.45s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .blob-btn-fill .blob:nth-child(2) {
+            transition-delay: 0.1s;
+        }
+
+        .blob-btn-fill .blob:nth-child(3) {
+            transition-delay: 0.2s;
+        }
+
+        .blob-btn-fill .blob:nth-child(4) {
+            transition-delay: 0.3s;
+        }
+
+        .blob-btn-fill .blob:nth-child(5) {
+            transition-delay: 0.4s;
+        }
+
+        .blob-btn-fill .blob:nth-child(6) {
+            transition-delay: 0.5s;
+        }
+
+        .blob-btn-fill:hover .blob {
+            transform: scale(1.6) translateY(0);
+        }
+
+        .blob-btn-fill:hover .btn-text {
+            background: blue;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .col-6-left {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 100vh;
+            align-items: center;
+        }
+
+        .container {
+            width: 100%;
+        }
+
+        section {
+            background-image: url(background.png);
+            overflow: hidden;
+        }
+
+        .col-6-right {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 100vh;
+            background-image: url(Rectangle\ 20759.png);
+            background-size: cover;
+            position: relative;
+        }
+
+        .right-content {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .row {
+            display: flex;
+        }
+
+        .images {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .circle {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .group-1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+        }
+
+        .group {
+            position: absolute;
+            right: 120px;
+            z-index: 10;
+        }
+
+        .union {
+            position: absolute;
+            right: 335px;
+            top: -35px;
+        }
+
+        .pb {
+            justify-content: space-between;
+            display: flex;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        .icon-images {
+            position: absolute;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            right: 527px;
+            gap: 29px;
+            top: -66px;
+        }
+
+        .f-l-icon {
+            gap: 33px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .i-t-icon {
+            display: flex;
+            flex-direction: column;
+            gap: 33px;
+        }
+
+        .immages {
+            position: absolute;
+            top: 26%;
+            right: -22%;
+        }
+
+        @media (max-width:1440px) {
+            .row {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .col-6-right {
+                width: 100%;
+                min-height: 810px;
+            }
+            .col-6-left{
+                min-height: 810px;
+            }
+
+        }
+
+        @media (max-width:768px) {
+            .group {
+                width: 200px;
+                right: 173px;
+                position: relative;
+                left: -100px;
+                top: -8px;
+            }
+
+            .col-6-right {
+                width: 100%;
+            }
+
+            .circle {
+                height: 400px;
+                width: 400px;
+            }
+
+            .facebook-icon {
+                height: 70px;
+                width: 70px;
+                left: 69px;
+                position: relative;
+            }
+
+            .link {
+                position: relative;
+                height: 70px;
+                width: 70px;
+                left: 69px;
+            }
+
+            .insta {
+                position: relative;
+                height: 70px;
+                width: 70px;
+                left: 69px;
+            }
+
+            .twiter {
+                position: relative;
+                height: 70px;
+                width: 70px;
+                left: 69px;
+            }
+
+            .union {
+                position: relative;
+                top: -291px;
+                left: -297px;
+                height: 303px;
+                width: 201px;
+            }
+        }
+
+        @media (max-width:576px) {
+            .group {
+                width: 200px;
+                right: 173px;
+                position: relative;
+                left: -100px;
+            }
+
+            .group-1-img {
+                max-width: 301px;
+            }
+
+            .group-img {
+                max-width: 190px;
+                position: relative;
+                top: 0;
+                left: -47px;
+
+            }
+
+            .col-6-right {
+                width: 100%;
+                min-height: 600px;
+            }
+
+            .circle {
+                height: 350px;
+                max-width: 350px;
+                width: 100%;
+            }
+
+            .circle-img {
+                max-width: 354px;
+                height: 354px;
+            }
+
+            .facebook-icon {
+                height: 70px;
+                width: 70px;
+                left: 182px;
+                top: -22px;
+                position: relative;
+            }
+
+            .link {
+                position: relative;
+                height: 70px;
+                width: 70px;
+                left: 265px;
+                top: -125px;
+            }
+
+            .insta {
+                position: relative;
+                height: 69px;
+                width: 69px;
+                left: 349px;
+                top: -223px;
+            }
+
+            .twiter {
+                position: relative;
+                height: 70px;
+                width: 70px;
+                left: 433px;
+                top: -325px;
+            }
+
+            .union {
+                display: none;
+            }
+
+            .mail-box {
+                width: 312px;
+            }
+
+            .password-box {
+                width: 312px;
+            }
+
+            .f-password {
+                margin-left: 88px;
+            }
+
+            .blob-btn-fill {
+                width: 312px;
+            }
+
+            .line-text {
+                width: 312px;
+            }
+
+            .facebook {
+                width: 156px;
+            }
+
+            .google {
+                width: 156px;
+            }
+
+            .gf-button {
+                gap: 4px;
+            }
+
+            .para {
+                margin-left: -92px;
+            }
+
+            h1 {
+                margin-left: -201px;
+            }
+        }
+
+        @media (max-width:375px) {
+            .group {
+                width: 200px;
+                right: 173px;
+                position: relative;
+                left: -100px;
+            }
+
+            .group-1-img {
+                max-width: 250px;
+            }
+
+            .group-img {
+                max-width: 170px;
+                position: relative;
+                top: 0;
+                left: -12px;
+
+            }
+
+            .col-6-right {
+                width: 100%;
+                min-height: 500px;
+            }
+            .col-6-left{
+                min-height: 613px;
+            }
+
+            .circle {
+                height: 315px;
+                max-width: 315px;
+                width: 100%;
+            }
+
+            .circle-img {
+                max-width: 310px;
+                height: 310px;
+            }
+
+            .facebook-icon {
+                height: 70px;
+                width: 70px;
+                left: 249px;
+                top: -1px;
+                position: relative;
+            }
+
+            .facebook-img {
+                max-width: 50px;
+                height: 50px;
+            }
+
+            .link {
+                position: relative;
+                height: 70px;
+                width: 70px;
+                left: 315px;
+                top: -104px;
+            }
+
+            .link-icon {
+                max-width: 50px;
+                height: 50px;
+            }
+
+            .insta {
+                position: relative;
+                height: 69px;
+                width: 69px;
+                left: 379px;
+                top: -202px;
+            }
+
+            .insta-icon {
+                max-width: 50px;
+                height: 50px;
+            }
+
+            .twiter {
+                position: relative;
+                height: 70px;
+                max-width: 70px;
+                left: 444px;
+                top: -302px;
+            }
+
+            .twiter-icon {
+                max-width: 50px;
+                height: 50px;
+            }
+
+            .union {
+                display: none;
+            }
+
+            .mail-box {
+                width: 260px;
+            }
+
+            .password-box {
+                width: 260px;
+            }
+
+            .f-password {
+                margin-left: 36px;
+            }
+
+            .blob-btn-fill {
+                width: 260px;
+            }
+
+            .line-text {
+                width: 260px;
+            }
+
+            .facebook {
+                width: 130px;
+            }
+
+            .google {
+                width: 130px;
+            }
+
+            .gf-button {
+                gap: 4px;
+            }
+
+            .para {
+                margin-left: -69px;
+                margin-bottom: 18px;
+                margin-top: 4px;
+                font-size: 12px;
+            }
+            .color{
+                font-size: 12px;
+            }
+
+            h1 {
+                margin-left: -158px;
+                margin-top: 20px;
+            }
+        }
+        @media (max-width:320px) {
+            .para{
+                font-size: 11px;
+                margin-left: -62px;
+            }
+            .color{
+                font-size: 11px;
+            }
+            h1{
+                font-size: 30px;
+            }
+            .r-me{
+                font-size: 13px;
+            }
+            .f-password{
+                font-size: 13px;
+            }
+        }
